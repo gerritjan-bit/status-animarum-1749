@@ -122,3 +122,12 @@ footer.voet div { max-width: 60rem; margin: 0 auto; padding: 1.25rem 1.5rem 2rem
 .sa-knoppen button { min-width: 7rem; }
 .sa-knoppen button[data-keuze="nee"] { background: transparent; color: var(--inkt); }
 footer.voet button, main button[data-sa-instellingen] { font-size: .95rem; }
+
+/*koffie*/
+.koffie-blok { margin: 2.5rem 0 1rem; padding: 1.1rem 1.25rem 1.25rem; background: var(--vlak); border: 1px solid var(--lijn); }
+.koffie-blok h2 { margin-top: 0; }
+.koffie-blok p { margin: 0 0 .9rem; }
+a.koffie-knop { display: inline-block; font: 600 1rem/1 var(--lees); padding: .7rem 1.1rem; background: var(--inkt);
+  color: var(--papier); text-decoration: none; border-radius: 2px; }
+a.koffie-knop:hover { text-decoration: underline; text-decoration-color: var(--lint); }
+/*/koffie*/
